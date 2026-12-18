@@ -30,9 +30,12 @@ const aziz = {
   degree: "Software Engineering (Licence), ISIMa Mahdia",
   now: "Engineering cycle at Tek-Up, focused on cybersecurity",
   languages: ["Arabic", "French", "English", "German (intermediate)"],
-  builds: ["AI-powered platforms", "bilingual FR/AR sites", "dashboards", "real-time apps"],
-  achievements: ["CTF Cybersecurity, 3rd place (Polytech 2025)", "End-of-studies project: AI learning platform at Smartech"],
-  lookingFor: "Part-time freelance missions alongside my studies",
+  builds: ["AI-powered platforms", "bilingual FR/AR sites", "dashboards"],
+  achievements: [
+    "CTF Cybersecurity, 3rd place (Polytech 2025)",
+    "AI learning platform for Smartech (PFE)",
+  ],
+  lookingFor: "Part-time freelance missions",
   next: ["Security", "Data science"],
 };
 ```
@@ -43,7 +46,7 @@ const aziz = {
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,react,vite,tailwind,threejs,framer,html,css&theme=dark" alt="Frontend" /><br/>
+<img src="https://skillicons.dev/icons?i=js,ts,react,vite,tailwind,threejs,html,css&theme=dark" alt="Frontend" /><br/>
 <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma,mysql,py,java,c&theme=dark" alt="Backend and languages" /><br/>
 <img src="https://skillicons.dev/icons?i=docker,git,github,vercel,postman,figma,linux,vscode&theme=dark" alt="Tools" />
 
@@ -153,8 +156,6 @@ Three roles (students, trainers, admins) with JWT-based RBAC on a 24+ model Pris
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pr1dator&layout=compact&hide_border=true&bg_color=0f172a&title_color=14b8a6&text_color=e2e8f0" alt="Top languages" />
 
 <img src="https://streak-stats.demolab.com/?user=Pr1dator&theme=dark&hide_border=true&background=0F172A&ring=14B8A6&fire=14B8A6&currStreakLabel=5EEAD4&sideLabels=E2E8F0&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8" alt="Streak" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pr1dator&bg_color=0f172a&color=5eead4&line=14b8a6&point=ffffff&area=true&area_color=14b8a6&hide_border=true" alt="Activity graph" width="95%" />
 
 </div>
 
