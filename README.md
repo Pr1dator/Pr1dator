@@ -25,7 +25,7 @@
 ## 👋 About me
 
 <div align="center">
-  <img src="assets/about.svg" alt="Terminal card: Med Aziz Masri, full-stack developer, software engineering degree, cybersecurity track at Tek-Up, CTF 3rd place 2025, available for part-time freelance missions" width="100%" />
+  <img src="about.svg" alt="Terminal card: Med Aziz Masri, full-stack developer, cybersecurity track at Tek-Up, CTF 3rd place 2025, available for part-time freelance missions" width="100%" />
 </div>
 
 ---
